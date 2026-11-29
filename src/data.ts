@@ -43,6 +43,7 @@ const SIZES: Record<string, [width: number, height: number]> = {
   "spendr-home": [480, 1219],
   "spendr-reports": [480, 1219],
   "tabquest-home": [1440, 900],
+  "tabquest-ranks": [1440, 900],
   "viewport-find": [1280, 800],
   "vision-api": [1440, 900],
 }
@@ -87,16 +88,22 @@ export const featured = {
 export const projects: Project[] = [
   {
     id: "tabquest",
-    name: "TabQuest",
+    name: "TabQuest v2",
     blurb: "Split the office order, then make paying up a game",
     description:
-      "Bill splitting for office group orders. Each receipt is divided among the people who ordered, and monthly spending and tip leaderboards, badges and a tip jar make settling up fun.",
+      "Bill splitting for office group orders, rebuilt to run free on Cloudflare. Pick your callsign to see what you owe across every open bill, each drawn as a boss whose armor breaks as people pay. Round up when you pay and the change counts as a tip on the monthly tip wall. Admins censor receipts in the browser before upload and settle everyone from one Collect All drawer.",
     platforms: ["web"],
-    tags: ["TanStack Start", "React", "Drizzle", "libSQL"],
-    repo: "https://github.com/uzuki-P/tabquest",
+    tags: ["TanStack Start", "Cloudflare Workers", "D1", "R2", "Better Auth"],
+    repo: "https://github.com/uzuki-P/tabquest-v2",
     icon: "receipt_long",
-    video: video("tabquest", 66),
-    media: { kind: "window", shot: shot("tabquest-home", "TabQuest month view with unpaid splits and the player leaderboard") },
+    video: video("tabquest", 83),
+    media: {
+      kind: "pair",
+      shots: [
+        shot("tabquest-home", "TabQuest v2 home with the callsign rail, Maya's pay-all card and open bills drawn as boss health bars"),
+        shot("tabquest-ranks", "TabQuest v2 ranks with the monthly spending board and the tip wall"),
+      ],
+    },
   },
   {
     id: "kalender-cuti",

@@ -63,7 +63,7 @@ at `https://uzuki-p.github.io/<repo>/`. The build uses relative asset paths, so 
 | Project | Source |
 | --- | --- |
 | OneCore CRM | capital-crm mocked Playwright fixtures (made-up data) |
-| TabQuest | public runtime on a throwaway DB seeded by `tools/tabquest-seed.ts` (made-up players) |
+| TabQuest v2 | tabquest-v2 dev server with its e2e API mock and demo merchant names (`tools/tabquest/`, Playwright) |
 | Kalender Cuti | the live site, https://kalender-cuti.vercel.app/2026/, at 1440×900 in light mode: May with 29 Mei selected, and the Setahun view |
 | Spendr | `spendr-kt/docs/screenshots/spendr-kt/` |
 | Pray Time | `pray-time-promo/public/app/` |
